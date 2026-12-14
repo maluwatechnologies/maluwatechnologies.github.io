@@ -241,6 +241,7 @@
   .project ul{margin:0 0 24px; padding:0; list-style:none}
   .project ul li{padding:5px 0 5px 24px; position:relative}
   .project ul li::before{content:"→"; position:absolute; left:0; color:var(--green-dark); font-weight:700}
+  .project-actions{display:flex; flex-wrap:wrap; gap:12px}
   .project-visual{
     background:var(--bg-soft); color:var(--ink); padding:38px 40px;
     border-left:1px solid var(--line);
@@ -589,20 +590,22 @@
 
       <article class="project">
         <div class="project-body">
-          <span class="status building">In progress</span>
-          <h3>Immigrants’ IT-Career Starter — Finland</h3>
-          <p>Official services explain Finland in general. Nobody maps the
-             <strong>IT-specific route</strong> through it. This app does — told by someone
-             walking it: integration training, Finnish reality, free Cisco certificates in the
-             right order, vocational ICT studies, helpdesk experience, first job applications.</p>
+          <span class="status live">Live · v1 launched 14 Dec 2026</span>
+          <h3>IT Start Finland</h3>
+          <p>A 6-stage roadmap for immigrants in Finland to their first IT support job —
+             from integration and Finnish to certificates, experience and applying smart.
+             Tick off each step and watch your progress grow, told by someone walking
+             the route himself.</p>
           <ul>
-            <li>6-stage roadmap with checklists</li>
-            <li>Finnish-for-IT words for each stage</li>
-            <li>Free Cisco certificate tracker</li>
-            <li>Job-readiness checklist, honest expectations</li>
+            <li>24 tick-off steps across six stages</li>
+            <li>Progress bar — ticks saved in your browser</li>
+            <li>Official resource links only</li>
             <li>No account, no personal data collected</li>
           </ul>
-          <a class="btn btn-outline" href="https://github.com/maluwatechnologies" target="_blank" rel="noopener">Follow on GitHub</a>
+          <div class="project-actions">
+            <a class="btn btn-bright" href="https://maluwatechnologies.github.io/it-start-finland/" target="_blank" rel="noopener">Open IT Start Finland&nbsp;↗</a>
+            <a class="btn btn-outline" href="https://github.com/maluwatechnologies/it-start-finland" target="_blank" rel="noopener">GitHub repo&nbsp;↗</a>
+          </div>
         </div>
         <div class="project-visual" aria-label="The six roadmap stages">
           <p class="cap">The route, in six stages</p>
@@ -632,6 +635,15 @@
       </div>
       <ol class="journey">
         <li class="latest">
+          <p class="date">14 Dec 2026</p>
+          <h3>Launched on GitHub Pages — first project shipped</h3>
+          <p>Maluwa Technologies launched on GitHub Pages at
+             <a href="https://maluwatechnologies.github.io/" target="_blank" rel="noopener">maluwatechnologies.github.io</a>,
+             and my first project, <a href="https://maluwatechnologies.github.io/it-start-finland/" target="_blank" rel="noopener">IT Start Finland</a>,
+             shipped its v1 — a 6-stage roadmap helping immigrants in Finland reach their
+             first IT support job.</p>
+        </li>
+        <li>
           <p class="date">14 Dec 2026</p>
           <h3>This website built</h3>
           <p>Maluwa Technologies gets its home: experience, services, projects and this
