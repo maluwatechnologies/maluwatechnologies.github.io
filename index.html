@@ -116,7 +116,9 @@
   }
   .hero h1{font-size:clamp(38px,6.4vw,64px); line-height:1.08; font-weight:700; margin:0 0 22px; letter-spacing:-.01em; color:var(--ink)}
   .hero h1 .accent{color:var(--green-dark)}
-  .hero p.lead{font-size:clamp(18px,2.6vw,21px); line-height:1.55; color:var(--muted); margin:0 0 34px; max-width:680px}
+  .hero p.lead{font-size:clamp(18px,2.6vw,21px); line-height:1.55; color:var(--muted); margin:0 0 24px; max-width:680px}
+  .availability{display:inline-flex; align-items:center; gap:9px; font-weight:600; color:var(--deep); background:var(--bg-tint); border:1px solid #CBE0CC; border-radius:999px; padding:8px 16px; margin:0 0 28px; font-size:15.5px}
+  .availability::before{content:""; width:9px; height:9px; border-radius:50%; background:var(--bright); flex:none}
   .hero-actions{display:flex; flex-wrap:wrap; gap:12px}
   .btn{
     display:inline-flex; align-items:center; gap:9px; min-height:50px;
@@ -347,6 +349,12 @@
     .explore-list a{grid-template-columns:44px 1fr auto; gap:12px; padding:20px 2px}
     .explore-list .t{font-size:19px}
   }
+  .finnish{padding:60px 0 0}
+  .finnish-in{display:grid; grid-template-columns:260px 1fr; gap:16px 56px; align-items:start}
+  .finnish .label{font-family:"IBM Plex Mono",monospace; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--green-dark); margin:6px 0 10px}
+  .finnish h2{font-size:clamp(26px,4vw,34px); line-height:1.15; margin:0; font-weight:700; letter-spacing:-.01em; color:var(--deep)}
+  .finnish .body{margin:4px 0 0; color:var(--muted); font-size:18px; line-height:1.65; max-width:720px}
+  @media (max-width:760px){ .finnish{padding:48px 0 0} .finnish-in{grid-template-columns:1fr; gap:10px} }
   footer{background:var(--deep-dark); color:#fff}
   .skip{position:absolute; left:-9999px; top:0; background:var(--bright); color:#041F08; padding:12px 18px; font-weight:700; z-index:100; border-radius:0 0 10px 0}
   .skip:focus{left:0}
@@ -378,15 +386,18 @@
   <div class="hero">
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <p class="kicker">Dennis Maluwa · Helsinki area, Finland</p>
+        <p class="kicker">Dennis Maluwa · IT Support &amp; Helpdesk · Helsinki area, Finland</p>
         <h1>IT support that gets people <span class="accent">back to work.</span></h1>
         <p class="lead">
-          I help people when their devices don’t cooperate — troubleshooting laptops, replacing
-          hardware, installing Windows, fixing driver issues and preparing devices for use.
-          Helpdesk experience, Cisco training, and practical tools I’m building in Finland.
+          For employers looking for dependable first-line IT support: hands-on helpdesk
+          experience in a Finnish school — troubleshooting laptops, replacing hardware,
+          installing Windows, fixing driver issues and preparing devices for use — backed
+          by Cisco training and ICT studies at Varia.
         </p>
+        <p class="availability">Open to IT support roles from Feb 2027</p>
         <div class="hero-actions">
           <a class="btn btn-bright" href="#experience">See my experience</a>
+          <a class="btn btn-ghost" href="dennis-maluwa-cv.pdf" download>Download CV (PDF)</a>
           <a class="btn btn-ghost" href="#contact">Get in touch</a>
         </div>
       </div>
@@ -418,6 +429,23 @@
       </div>
     </div>
   </div>
+
+  <section class="finnish" lang="fi" aria-labelledby="suomeksi">
+    <div class="wrap finnish-in">
+      <div>
+        <p class="label">Suomeksi</p>
+        <h2 id="suomeksi">Yhteenveto työnantajille</h2>
+      </div>
+      <p class="body">Olen Dennis Maluwa, tieto- ja viestintätekniikan opiskelija Variassa
+        (2026–2028). Minulla on käytännön kokemusta IT-tuesta Tikkurilan lukiosta:
+        kannettavien tietokoneiden vianmäärityksestä, laitteisto-osien vaihdosta, Windowsin
+        asennuksesta, ajuriongelmien ratkaisusta sekä Abitti-koelaitteiden valmistelusta.
+        Lisäksi minulla on Cisco-koulutusta tietoturvasta, verkoista ja käyttöjärjestelmistä
+        sekä perustuntemus Microsoft Intune-, Windows Autopilot- ja ServiceNow-työkaluista.
+        Työskentelen sujuvasti englanniksi, ja suomen kielen taitoni kehittyy jatkuvasti.
+        Olen avoin IT-tukitehtäville helmikuusta 2027 alkaen.</p>
+    </div>
+  </section>
 
   <div class="explore">
     <div class="wrap">
@@ -458,8 +486,8 @@
               <li>Driver issue resolution</li>
               <li>Abitti exam device preparation</li>
               <li>IT equipment inventory</li>
-              <li>Exposure to Microsoft Intune &amp; Windows Autopilot</li>
-              <li>Exposure to ServiceNow ticketing</li>
+              <li>Working knowledge of Microsoft Intune &amp; Windows Autopilot</li>
+              <li>Working knowledge of ServiceNow ticketing</li>
             </ul>
           </div>
         </article>
@@ -486,11 +514,11 @@
         </article>
 
         <article class="role">
-          <div class="when">2013 – 2023<br/>Zimbabwe → Finland</div>
+          <div class="when">2013 – present<br/>Zimbabwe → Finland</div>
           <div>
             <h3>Founder, <a href="https://muse.ai/s/passion-arts-media-website-qp6xst7kxox0xig/EeQhoVQwQJYfXpaVfg9GSD1c0sh_Uw4-uyxPMjJwip0" target="_blank" rel="noopener">Passion Arts Media&nbsp;↗</a></h3>
             <p class="org">Photography &amp; video brand</p>
-            <p>Built and ran a creative media business for ten years — photography and video
+            <p>Founded and run a creative media business since 2013 — photography and video
                work that continues today in Finland.</p>
           </div>
         </article>
@@ -513,17 +541,17 @@
         </div>
         <div>
           <h3 class="sub-h">Skills</h3>
-          <p class="sub-note">What I work with day to day.</p>
+          <p class="sub-note">Hands-on skills, with working knowledge noted where that’s the honest level.</p>
           <ul class="chips">
             <li>Windows support</li>
             <li>Hardware repair</li>
-            <li>Microsoft Intune</li>
-            <li>Windows Autopilot</li>
-            <li>ServiceNow</li>
+            <li>Microsoft Intune (working knowledge)</li>
+            <li>Windows Autopilot (working knowledge)</li>
+            <li>ServiceNow (working knowledge)</li>
             <li>TCP/IP · DNS · DHCP</li>
             <li>Routers &amp; switches</li>
             <li>Endpoint security</li>
-            <li>Device imaging &amp; setup</li>
+            <li>Windows installation &amp; setup</li>
             <li>IT inventory</li>
           </ul>
           <h3 class="sub-h">Languages</h3>
@@ -563,8 +591,8 @@
         <div class="service">
           <span class="num">/03</span>
           <h3>Microsoft 365 &amp; Intune basics</h3>
-          <p>Device enrolment and day-to-day administration basics with Microsoft Intune and
-             Windows Autopilot, so new devices are ready for their users faster.</p>
+          <p>Working knowledge of Microsoft Intune and Windows Autopilot for device enrolment
+             and day-to-day administration basics, so new devices are ready for their users faster.</p>
         </div>
         <div class="service">
           <span class="num">/04</span>
@@ -699,6 +727,7 @@
         </a>
       </div>
       <div class="copy-row">
+        <a class="btn btn-bright" href="dennis-maluwa-cv.pdf" download>Download CV (PDF)</a>
         <button class="copy-btn" id="copyEmail" type="button">Copy email address</button>
         <span class="copy-msg" id="copyMsg" role="status" aria-live="polite"></span>
       </div>
